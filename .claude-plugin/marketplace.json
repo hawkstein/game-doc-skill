@@ -1,0 +1,14 @@
+{
+  "name": "game-doc-skill",
+  "owner": {
+    "name": "hawkstein"
+  },
+  "plugins": [
+    {
+      "name": "game-doc",
+      "source": "./",
+      "description": "Generate a simple game design document for a solo game jam by answering a series of questions",
+      "version": "1.0.0"
+    }
+  ]
+}
